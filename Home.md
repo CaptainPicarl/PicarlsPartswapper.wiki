@@ -21,4 +21,6 @@ The following images of the Partswapper interface immediately after I had replac
 From left to right, we have the following screens:
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/58df101d-b875-418a-9e9b-54bda8958a98)
 
+Post-STC Armor Tritanium-er:
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/7da506a2-82e5-47e6-9804-38fe4ce164e2)
 
