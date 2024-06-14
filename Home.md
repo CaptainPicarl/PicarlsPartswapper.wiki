@@ -10,11 +10,26 @@ I'm sharing this tool because I have enjoyed Space Engineers greatly over the ye
 
 I hope this tool can help any of you on servers with tiered tech spend less time hunting blocks in your grids, and more time flying!
 
+# Open Source?
+You should open source this! Get help on it!" I've had said to me. However:
+  - Partswapper's TUI version was once open sourced!
+    - Collaborators never stepped forward.
+    - The folk who might have been collaborators were kinda creeps.
+    - Working with random folks on the internet would take more bandwidth and headspace to manage than I'd like to deal with right now.
+      - I prefer keeping this as my 'garage project' that I improve occasionally, release to you folk, but ultimately retain control of.
+
 # Installation
 - Partswapper is only supported on Windows OS
 
 Just run the program out of the unzipped Partswapper directory on a Windows machine, and it should *just go*.
 Write an issue if not!
+# Known issues
+- The interface is ugly
+  - I know.
+- There's a bunch of controls that do nothing / do something poorly / seem vestigial from development!
+  - Yeah, that's gonna happen. I'm prioritizing getting cool features-and-functions out the door over polish.
+- Something is broken! Ahhhh!
+  - Keep calm and write an issue. It's free. Just a Github account and clicking the 'Issues' tab above, then follow the 'New Issue' prompt.
 
 # Functionality
 The following are explanations-via-demonstration of the major functions of Picarl's Partswapper.
