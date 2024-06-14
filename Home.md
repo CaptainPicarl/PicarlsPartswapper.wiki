@@ -78,7 +78,6 @@ Depending on which radio button you choose (All Armor / Heavy Armor Only): this 
 
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/02ec9cdc-d569-4c0b-95a6-5c89a312db59)
 
-
 ## Weaponcore Stats - WIP/Broken
 Probably the next-biggest feature in the pack: Partswapper iterates through all of your mod folders, compiles the weaponcore data definitions, and plots their definition values (pre-overrides) into a graphing engine.
 
