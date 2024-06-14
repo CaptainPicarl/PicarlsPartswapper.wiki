@@ -78,6 +78,20 @@ If you play on the Star Trek: The Continuum server, but you have a design that i
 
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/cc40e166-5812-431c-b97b-58efff5326aa)
 
+### Remove Blocks Except
+This tool will iterate through all the blocks in your ship, and if that 
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/d3741d59-7128-4813-b7c6-2546b02275bc)
+
+### Remove Specific Blocks
+This tool will iterate through all the blocks in your ship, and if that block variant name contains the term you provided: It will be deleted.
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/bb15d9aa-512a-452d-a6b6-31b779dc26c5)
+
+### Remove Armor
+Depending on which radio button you choose (All Armor / Heavy Armor Only): this tool will remove all armor from your ship.
+
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/02ec9cdc-d569-4c0b-95a6-5c89a312db59)
+
+
 ### Auto-Backup
 Every time you perform an operation with Partswapper: It will attempt to make a backup of your grid.
 You can find these backups, dynamically-named with timestamp, in the blueprint folder of the grid you were trying to modify:
@@ -90,23 +104,9 @@ Simply remove everything in the name besides "bp" (if you have file extensions t
 
 Disclaimer: I am not responsible for busted block orientations. Go yell at your local modmaker for that.
 
-### Remove Blocks Except
-This tool will iterate through all the blocks in your ship, and if that 
-![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/d3741d59-7128-4813-b7c6-2546b02275bc)
-
-
-
-### Remove Specific Blocks
-This tool will iterate through all the blocks in your ship, and if that block variant name contains the term you provided: It will be deleted.
-![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/bb15d9aa-512a-452d-a6b6-31b779dc26c5)
-
-### Remove Armor
-Depending on which radio button you choose (All Armor / Heavy Armor Only): this tool will remove all armor from your ship.
-
-![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/02ec9cdc-d569-4c0b-95a6-5c89a312db59)
-
 ## Weaponcore Stats - WIP/Broken
 Probably the next-biggest feature in the pack: Partswapper iterates through all of your mod folders, compiles the weaponcore data definitions, and plots their definition values (pre-overrides) into a graphing engine.
+
 
 Currently - There's only one stats window that appears, it's ugly, and the colors are whack. I know all of that.
 The underlying parser is still being written, and modeling takes some time. That said - it's coming along!
