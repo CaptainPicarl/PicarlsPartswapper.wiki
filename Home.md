@@ -78,6 +78,16 @@ If you play on the Star Trek: The Continuum server, but you have a design that i
 
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/cc40e166-5812-431c-b97b-58efff5326aa)
 
+### Auto-Backup
+Every time you perform an operation with Partswapper: It will attempt to make a backup of your grid.
+You can find these backups, dynamically-named with timestamp, in the blueprint folder of the grid you were trying to modify:
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/f106f12f-b45b-4831-bad8-e2638afd45a4)
+
+### Auto SBC5 Deletion
+Every time you perform an operation with Partswapper: It will attempt to remove the existing SBC5 (compiled SBC) of the grid you are working on.
+This allows you to simply make changes, alt-tab back into game, and re-paste your grid to see the changes immediately!
+Simply remove everything in the name besides "bp" (if you have file extensions turned off), or otherwise just correct the sbc filename to match 'bp.sbc' - and you will have recovered that file to the previously-named timestamp!
+
 Disclaimer: I am not responsible for busted block orientations. Go yell at your local modmaker for that.
 
 ### Remove Blocks Except
