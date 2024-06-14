@@ -1,13 +1,22 @@
 Welcome to the PicarlsPartswapper wiki!
+
+# Introduction
+PartSwapper is a tool that shares a category with SEToolbox and all the other blueprint editors out there. That said: This one is mine, and I've gone through a good amount of trouble to slap a baja blast-flavored GUI on it since I know you folk like buttons and stuff.
+
+I'd appreciate it if you wrote issues here on Github and spared my DM's.
+Don't get me wrong - I'll answer where I can, but if the issue seems to have any kind of depth: Spare us both, and write the issue here on Github.
+
+I'm sharing this tool because I have enjoyed Space Engineers greatly over the years, and this is my effort to minimize the time folk spend in creative on their servers while upgrading ships - so they can spend more time playing in survival. We have all been fortunate to have a great modding community that has kept this game going: so I consider this a sort of public service in-kind on my behalf. 
+
+I hope this tool can help any of you on servers with tiered tech spend less time hunting blocks in your grids, and more time flying!
+
 # Installation
+- Partswapper is only supported on Windows OS
 
-Just run the program out of the unzipped Partswapper directory on a Windows machine, and it should *just go*. Hopefully. You might need a framework.
+Just run the program out of the unzipped Partswapper directory on a Windows machine, and it should *just go*.
+Write an issue if not!
 
-Windows-only, btw.
-
-TODO: Better installation section
-
-# Functions
+# Functionality
 The following are explanations-via-demonstration of the major functions of Picarl's Partswapper.
 These screenshots will likely look a little different as versions progress, but I'll try to keep these updated.
 
