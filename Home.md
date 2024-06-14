@@ -11,7 +11,8 @@ I'm sharing this tool because I have enjoyed Space Engineers greatly over the ye
 I hope this tool can help any of you on servers with tiered tech spend less time hunting blocks in your grids, and more time flying!
 
 # Open Source?
-You should open source this! Get help on it!" I've had said to me. However:
+You should open source this! Get help on it!" I've had said to me. 
+However:
   - Partswapper's TUI version was once open sourced!
     - Collaborators never stepped forward.
     - The folk who might have been collaborators were kinda creeps.
