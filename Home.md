@@ -24,3 +24,4 @@ From left to right, we have the following screens:
 Post-STC Armor Tritanium-er:
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/7da506a2-82e5-47e6-9804-38fe4ce164e2)
 
+Ahghgh I gotta write this stuff but i am only one man oh god.
