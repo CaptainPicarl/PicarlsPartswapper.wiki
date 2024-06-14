@@ -73,4 +73,7 @@ Depending on which radio button you choose (All Armor / Heavy Armor Only): this 
 ## Weaponcore Stats - WIP/Broken
 Probably the next-biggest feature in the pack: Partswapper iterates through all of your mod folders, compiles the weaponcore data definitions, and plots their definition values (pre-overrides) into a graphing engine.
 
-Currently - There's only one stats window that appears, it's ugly, and the colors are whack. I know all of tha
+Currently - There's only one stats window that appears, it's ugly, and the colors are whack. I know all of that.
+The underlying parser is still being written, and modeling takes some time. That said - it's coming along!
+
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/e50ef4e7-c9a4-4d08-b005-5c498826560a)
