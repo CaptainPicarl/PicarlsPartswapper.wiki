@@ -82,7 +82,8 @@ Disclaimer: I am not responsible for busted block orientations. Go yell at your 
 
 ### Remove Blocks Except
 This tool will iterate through all the blocks in your ship, and if that 
-![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/0b17fc13-e784-4bdd-9511-9cd095d600ee)
+![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/d3741d59-7128-4813-b7c6-2546b02275bc)
+
 
 
 ### Remove Specific Blocks
