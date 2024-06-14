@@ -115,3 +115,4 @@ The underlying parser is still being written, and modeling takes some time. That
 
 #Known Issues
 - 14JUN2024: If you blow past the prompt to setup your SE Dir or ModsDir - You're gonna throw Exceptions later. 
+- 14JUN2024: Some blueprint filenames / paths may have issues if you have crazy characters in there. If you find errors in the event logs about the XML Viewer failing to load: Try changing blueprint names/paths to something a little less complicated.
