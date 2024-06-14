@@ -11,7 +11,7 @@ TODO: Better installation section
 The following are explanations-via-demonstration of the major functions of Picarl's Partswapper.
 These screenshots will likely look a little different as versions progress, but I'll try to keep these updated.
 
-## ShipRenderer - WIP/Broken
+## GridRenderer - WIP/Broken
 View a slice-by-slice image of your ship!
 
 https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/b674694a-2391-44b3-bc30-745404c21cb4
