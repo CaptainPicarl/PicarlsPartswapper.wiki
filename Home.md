@@ -112,3 +112,6 @@ Currently - There's only one stats window that appears, it's ugly, and the color
 The underlying parser is still being written, and modeling takes some time. That said - it's coming along!
 
 ![image](https://github.com/CaptainPicarl/PicarlsPartswapper/assets/109193553/e50ef4e7-c9a4-4d08-b005-5c498826560a)
+
+#Known Issues
+- 14JUN2024: If you blow past the prompt to setup your SE Dir or ModsDir - You're gonna throw Exceptions later. 
