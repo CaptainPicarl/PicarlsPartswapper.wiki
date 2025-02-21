@@ -64,7 +64,4 @@ Delete that file to 'reset' PartSwapper - and you should get the prompt to point
 * Image Manipulation - Yeah: You can't, at this time, manipulate the orientation of the rendering grid. It's not a priority, but it's a (WIP).
 
 ### FacistFee
-No, I will not remove my political splash intro screen.
-What can you do about it? Nothing. Better yet: Stop using the program. 
-If your snowflake sensibilities are offended by that message - I don't want to help you anyways.
-This world is political. This software is mine. You have no say in it. 
+No, I will not remove my protest splash intro screen.
